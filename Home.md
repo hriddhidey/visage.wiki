@@ -34,6 +34,7 @@ Arguments, return value, and error are all same as for `get_face_data()`
 
 This class handles the application of makeup. Functions available for use:
 > **apply_lipstick(filename, red, blue, green)**: Applies lipstick on the passed image of a face.
+
 Arguments:
 1. `filename (str)`: Path for stored input image file.
 2. `red (int)`: Red value of RGB colour code of lipstick shade.
@@ -43,7 +44,8 @@ Arguments:
 Returns: `filepath (str)` of the saved output file, with applied lipstick.
 
 > **apply_liner()**: Applies black eyeliner on the passed image of a face.
-Arguements:
+
+Arguments:
 1. `filename (str)`: Path for stored input image file.
 
 Returns: `filepath (str)` of the saved output file, with applied lipstick.
