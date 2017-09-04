@@ -1,6 +1,6 @@
 # Welcome to the Visage wiki!
 
-The module consists of two classes - [DetectLandmarks](https://github.com/hriddhidey/visage/wiki/#detect-landmarks) and [ApplyMakeup](https://github.com/hriddhidey/visage/wiki/#apply-makeup). The functionalities provided by them are as mentioned below:
+The module consists of two classes - [DetectLandmarks](https://github.com/hriddhidey/visage/wiki/#detectlandmarks) and [ApplyMakeup](https://github.com/hriddhidey/visage/wiki/#applymakeup). The functionalities provided by them are as mentioned below:
 
 ## [DetectLandmarks](#detect-landmarks)
 This class handles all operations related to facial landmark detection. It provides three functions-
